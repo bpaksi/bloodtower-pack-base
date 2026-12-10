@@ -1,5 +1,13 @@
 # Base pack copy: battle, battle ends, quest payout
 
+> **Status: pack-v2 era note. Superseded by pack-v3 (banner added 2026-12-10).** This note was written before the pack moved to `pack.json` (format `pack-v3`). The words in it are still the accepted text; the file paths and loader details below are not current. Read them like this:
+>
+> - `pack.yaml` is now this repo's `pack.json`. `packs/base/tuning.yaml` is the `tuning` block in `pack.json` (`tuning.gold.won_quest`).
+> - "Base-pack assets have no `text` field" is no longer true for captions: in pack-v3 a caption is an atomic with `kind: "caption"` and a `text` field (at most 120 characters, A1-13), declared as `<voice id>.caption`. The seven base narrator lines still have **no** caption, so this note is the only place the six `vo.narrator.*` texts live.
+> - The loader no longer skips Markdown notes through `apps/bloodtower/src/server/pack/v2/load.ts` (`isMarkdownNote`); that file is gone. The compiler reads only `pack.json`, so this note is ignored by it.
+> - The six `vo.narrator.battle-*` clips described under "Follow-ups" are now declared in `pack.json` with their files in `assets/`.
+> - Engine paths (`apps/bloodtower/src/...`) are as of the original note; check them against the bloodtower repo before relying on them.
+
 Final player-facing text for issues #672, #676 and #693, written 2026-11-30 for Loremaster's request m-20261130-fc8b70f5. A later code PR swaps the placeholders for these lines and cites the ids.
 
 **Why this is a note.** `pack.yaml` is a strict schema with no copy section, and base-pack assets have no `text` field. The loader skips Markdown notes in a pack folder (`apps/bloodtower/src/server/pack/v2/load.ts`, `isMarkdownNote`). So the copy is here, and each row names the code constant the swap PR changes. If a later PR adds a pack copy section, these ids move into it unchanged.
