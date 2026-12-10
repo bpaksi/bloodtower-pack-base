@@ -1934,27 +1934,37 @@
     "amb.wild": {
       "type": "atomic",
       "kind": "ambient",
-      "file": "audio/amb.wild.m4a"
+      "file": "audio/amb.wild.m4a",
+      "prompt": "Seamless 96 s stereo loop. Open grassland wind: grass rippling in gusts over a broad low air bed, one distant thunder roll about 1:00 into the loop. Neutral enough to sit under the wild, north, dungeon and leave scenes that share it. Subtle under narration (-30 LUFS).",
+      "lore": "The Grass Sea: miles of open ground, wind with nothing to stop it, and a storm that never quite arrives."
     },
     "amb.forest": {
       "type": "atomic",
       "kind": "ambient",
-      "file": "audio/amb.forest.m4a"
+      "file": "audio/amb.forest.m4a",
+      "prompt": "Seamless 80 s stereo loop. Dark-fantasy forest edge at dusk: slow wind moving through old canopy, faint dry-leaf rustle, a few far branch creaks and twig ticks, sparse drips off wet leaves, a distant owl (a double hoot early, a single one later). No melody. Subtle under narration (-30 LUFS).",
+      "lore": "The forest road below the Tower: old growth nobody has cut since the keep fell. Nothing here is loud, but nothing is quite alone."
     },
     "amb.mountains": {
       "type": "atomic",
       "kind": "ambient",
-      "file": "audio/amb.mountains.m4a"
+      "file": "audio/amb.mountains.m4a",
+      "prompt": "Seamless 88 s stereo loop. Cold thin wind over bare rock: low howl underneath, resonant whistling that drifts between pitches, three far scree slides echoing down a canyon. No melody. Subtle under narration (-30 LUFS).",
+      "lore": "The high passes north of the keep, where the wind carries sound farther than anyone can follow it."
     },
     "mus.battle": {
       "type": "atomic",
       "kind": "music",
-      "file": "audio/mus.battle.m4a"
+      "file": "audio/mus.battle.m4a",
+      "prompt": "Seamless 60 s stereo loop, 96 BPM, D minor. Low bowed-string drone; driving eighth-note cello ostinato from bar 5; war drums and frame drum, iron hits; cello and viola melody from bar 9; noise riser and sixteenth-note drum fill in the last bar back to the top. Same strings-and-bells palette as the Ruined Keep pg-music bed (-26 LUFS).",
+      "lore": "What the keep sounds like when it remembers it was a fortress."
     },
     "mus.dawn": {
       "type": "atomic",
       "kind": "music",
-      "file": "audio/mus.dawn.m4a"
+      "file": "audio/mus.dawn.m4a",
+      "prompt": "Seamless 96 s stereo loop, 60 BPM, D minor opening toward F and B-flat. Slow bowed-string pads; solo cello answers the Keep's falling motif (F-D-B-flat-A) with a rising A-B-flat-D-F; sparse high bell glints like first light; a soft low toll at the start and the middle. Hopeful but somber (-26 LUFS).",
+      "lore": "The night is over. The road is still long, and not everyone who started it is here."
     },
     "bd.wild": {
       "type": "atomic",
