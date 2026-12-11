@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   check:
-    uses: bpaksi/bloodtower/.github/workflows/pack-check.yml@8481a6da7ebd82f3a86bcd12319909532765f573
+    uses: bpaksi/bloodtower/.github/workflows/pack-check.yml@8c0bd05c127e28cb16b7cf77ea9fa894c782e6a5
     with:
-      bloodtower-ref: 8481a6da7ebd82f3a86bcd12319909532765f573
+      bloodtower-ref: 8c0bd05c127e28cb16b7cf77ea9fa894c782e6a5
       pack-path: "."
