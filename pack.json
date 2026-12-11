@@ -1814,122 +1814,170 @@
     "portrait.hero-a": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/portrait.hero-a.webp"
+      "file": "assets/portrait.hero-a.webp",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, 2048x2048, warm side light on a dark soot ground, chiaroscuro, no text or border. Halden, a bald, bearded fighter with a broken-nosed, scarred face, mail and padded coat, a round shield and a sword hilt at his shoulder.",
+      "lore": "Halden, fighter (hero-a; name locked 2026-12). Player hero, not voiced, not a schema character. Shield Wall, Weapon Master."
     },
     "portrait.hero-b": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/portrait.hero-b.webp"
+      "file": "assets/portrait.hero-b.webp",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, 2048x2048, warm side light on a dark soot ground, chiaroscuro, no text or border. Tilda, a weathered middle-aged woman healer in a plain hooded wool robe, a small warm light cupped in one raised hand.",
+      "lore": "Tilda, healer (hero-b; name locked). Player hero, not voiced, not a character. Lightning, Mend."
     },
     "portrait.hero-c": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/portrait.hero-c.webp"
+      "file": "assets/portrait.hero-c.webp",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, 2048x2048, warm side light on a dark soot ground, chiaroscuro, no text or border. Silas, an old magic-user in a dark hood, long white beard, a gnarled staff over his shoulder, a small flame floating above his open palm.",
+      "lore": "Silas, magic-user (hero-c; name locked). Player hero, not voiced, not a character. Magic Missile, Fireball."
     },
     "portrait.hero-d": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/portrait.hero-d.webp"
+      "file": "assets/portrait.hero-d.webp",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, 2048x2048, warm side light on a dark soot ground, chiaroscuro, no text or border. Fenn, a young scout with cropped dark hair, a hard level stare, a wrapped scarf and leather harness with straps across the chest.",
+      "lore": "Fenn, scout (hero-d; name locked). Player hero, not voiced, not a character. Shadow, Slip Past."
     },
     "portrait.hero-e": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/portrait.hero-e.webp"
+      "file": "assets/portrait.hero-e.webp",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, 2048x2048, warm side light on a dark soot ground, chiaroscuro, no text or border. Calder, a rugged ranger with long wind-tossed hair, stubble and a fur-collared coat, a bow and quiver behind the shoulder.",
+      "lore": "Calder, ranger (hero-e; name locked). Player hero, not voiced, not a character. Beast Hunter, Pathfinder."
     },
     "portrait.hero-f": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/portrait.hero-f.webp"
+      "file": "assets/portrait.hero-f.webp",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, 2048x2048, warm side light on a dark soot ground, chiaroscuro, no text or border. Rhian, a red-haired bard with a long braid, a faint smile, a worn leather vest and the neck of a lute at the lower edge.",
+      "lore": "Rhian, bard (hero-f; name locked). Player hero, not voiced, not a character. Silver Tongue, Rally."
     },
     "snd.listen-nothing": {
       "type": "atomic",
       "kind": "sfx",
-      "file": "assets/snd.listen-nothing.m4a"
+      "file": "assets/snd.listen-nothing.m4a",
+      "prompt": "2.5 s mono one-shot. Listening at a door with nothing behind it: still air, faint room tone, nothing happens. Matches the other two listen sounds in loudness.",
+      "lore": "Listen at a door, nothing there: still air (DEC-618). Must sound like the other two listen sounds in loudness."
     },
     "snd.listen-trap": {
       "type": "atomic",
       "kind": "sfx",
-      "file": "assets/snd.listen-trap.m4a"
+      "file": "assets/snd.listen-trap.m4a",
+      "prompt": "2.5 s mono one-shot. Listening at a door with a trap behind it: a small mechanical click, then a single drip. Not louder than the other listen sounds.",
+      "lore": "Listen at a door, a trap: a click and a drip (DEC-618). Not louder than the others."
     },
     "snd.listen-battle": {
       "type": "atomic",
       "kind": "sfx",
-      "file": "assets/snd.listen-battle.m4a"
+      "file": "assets/snd.listen-battle.m4a",
+      "prompt": "2.5 s mono one-shot. Listening at a door with foes behind it: shuffling feet and slow breathing. Wrong hints must sound the same as true ones.",
+      "lore": "Listen at a door, foes beyond: shuffling and breathing (DEC-618). Wrong hints must sound the same as true ones."
     },
     "snd.battle_start": {
       "type": "atomic",
       "kind": "sfx",
-      "file": "assets/snd.battle_start.m4a"
+      "file": "assets/snd.battle_start.m4a",
+      "prompt": "3.1 s mono one-shot (as shipped). Battle sting: a blade drawn, one low drum hit, then the Tower flash. Dry and physical, no brass.",
+      "lore": "Base battle sting: a blade drawn, one low drum, then the tower flash. About 3 s, dry and physical."
     },
     "vo.narrator.battle-round-won": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/vo.narrator.battle-round-won.m4a"
+      "file": "assets/vo.narrator.battle-round-won.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 5.6 s, grim and plain. Speak exactly: \"A clean strike. The foe gives ground.\" (from the text row in COPY-battle-and-quest.md; the pack has no caption for this line).",
+      "lore": "Loremaster, round won. Plays on the Round won beat; the beat waits for the audio. Same line at every foe level. Words: \"A clean strike. The foe gives ground.\""
     },
     "vo.narrator.battle-round-lost": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/vo.narrator.battle-round-lost.m4a"
+      "file": "assets/vo.narrator.battle-round-lost.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 5.6 s, grim and plain. Speak exactly: \"The foe strikes back, and the blow lands.\" (from the text row in COPY-battle-and-quest.md; the pack has no caption for this line).",
+      "lore": "Loremaster, round lost. The foe's blow lands. One clip for every battle. Words: \"The foe strikes back, and the blow lands.\""
     },
     "vo.narrator.battle-victory": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/vo.narrator.battle-victory.m4a"
+      "file": "assets/vo.narrator.battle-victory.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 5.5 s, grim and plain. Speak exactly: \"The foe falls. The field is yours.\" (from the text row in COPY-battle-and-quest.md; the pack has no caption for this line).",
+      "lore": "Loremaster, victory. Names no card (gold-only ruling 2026-11-30). Words: \"The foe falls. The field is yours.\""
     },
     "vo.narrator.battle-reward": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/vo.narrator.battle-reward.m4a"
+      "file": "assets/vo.narrator.battle-reward.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 5.5 s, grim and plain. Speak exactly: \"You search the fallen and gather what coin they carried.\" (from the text row in COPY-battle-and-quest.md; the pack has no caption for this line).",
+      "lore": "Loremaster, reward beat: gold only in 1.0. Searching the fallen for coin. Words: \"You search the fallen and gather what coin they carried.\""
     },
     "vo.narrator.battle-retreat": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/vo.narrator.battle-retreat.m4a"
+      "file": "assets/vo.narrator.battle-retreat.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 6.2 s, grim and plain. Speak exactly: \"You break away and fall back. It was not free.\" (from the text row in COPY-battle-and-quest.md; the pack has no caption for this line).",
+      "lore": "Loremaster, retreat result: breaking away costs something. Words: \"You break away and fall back. It was not free.\""
     },
     "vo.narrator.battle-fall": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/vo.narrator.battle-fall.m4a"
+      "file": "assets/vo.narrator.battle-fall.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 7.4 s, grim and plain. Speak exactly: \"Beaten, you drag yourselves clear. The foe takes its toll.\" (from the text row in COPY-battle-and-quest.md; the pack has no caption for this line).",
+      "lore": "Loremaster, fall result: beaten and dragging clear; the foe takes its toll. Also the battle.defeat default. Words: \"Beaten, you drag yourselves clear. The foe takes its toll.\""
     },
     "glyph-road": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/glyph-road.webp"
+      "file": "assets/glyph-road.webp",
+      "prompt": "Flat seal glyph, 512x512: a red-orange mark on a near-black ground inside a ragged double ring, no text. A road winding up to a point on a flat horizon, a small waystone beside it.",
+      "lore": "Seal boon glyph, the road: a plain mark of a road winding to a point on the horizon, a small waystone beside it. Boon text: the long road gives a little."
     },
     "glyph-keep": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/glyph-keep.webp"
+      "file": "assets/glyph-keep.webp",
+      "prompt": "Flat seal glyph, 512x512: a red-orange mark on a near-black ground inside a ragged double ring, no text. A crenellated block of stone with a cracked arch gate.",
+      "lore": "Seal boon glyph, the keep: a block of old stone, a gate arch. Boon text: the old stone holds you steady."
     },
     "glyph-warden": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/glyph-warden.webp"
+      "file": "assets/glyph-warden.webp",
+      "prompt": "Flat seal glyph, 512x512: a red-orange mark on a near-black ground inside a ragged double ring, no text. A shield outline with a pale diamond at its centre.",
+      "lore": "Seal boon glyph, the Warden: a shield outline with a pale diamond (the shard) at its centre, drawn as a seal mark. Boon text: the Warden's mark drives you on."
     },
     "finale-loss.tower~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-loss.tower~vo-01.m4a"
+      "file": "assets/finale-loss.tower~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.8 s, grim and plain. Speak exactly: \"The Tower keeps you. No one comes down the stairs, and the roads are his for good.\" (text as drafted by Loremaster; the pack has no caption for this line and no copy note holds it).",
+      "lore": "Loremaster, loss when every hero falls inside the Tower (DEC-956). Counts no one; echoes the skulls loss's 'the roads are his for good'. Words: \"The Tower keeps you. No one comes down the stairs, and the roads are his for good.\""
     },
     "por.narrator": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/por.narrator.png"
+      "file": "assets/por.narrator.png",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, same crop as portrait.hero-a to hero-f: face about 60% of the frame height, eyes about 38% from the top, turned about 3/4, eyes to camera, mouth fully visible and unobstructed in a relaxed closed REST pose, no hand near the face. Chiaroscuro against a dark soot ground, one warm side light (candle or firelight) from camera left, deep shadow on the far side. Weathered, specific face, plain period costume, same impasto and palette as the backdrops. Full-bleed, no border, no text. The Loremaster: old storyteller, lined face lit by a single candle from below-left, rest in shadow, plain dark coat, no badge.",
+      "lore": "The Loremaster, default: a seated old storyteller seen in lamplight, face half in shadow. Not shown in Ruined Keep (audio plus captions only). Placeholder file for now."
     },
     "por.narrator~grim": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/por.narrator~grim.png"
+      "file": "assets/por.narrator~grim.png",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, same crop as portrait.hero-a to hero-f: face about 60% of the frame height, eyes about 38% from the top, turned about 3/4, eyes to camera, mouth fully visible and unobstructed in a relaxed closed REST pose, no hand near the face. Chiaroscuro against a dark soot ground, one warm side light (candle or firelight) from camera left, deep shadow on the far side. Weathered, specific face, plain period costume, same impasto and palette as the backdrops. Full-bleed, no border, no text. The Loremaster, grim: same face and crop, the candle guttering, brow lowered.",
+      "lore": "The Loremaster, grim: same figure, lamp low, eyes down. Used for grave beats (DEC-834). Placeholder file for now."
     },
     "mouth.narrator": {
       "type": "atomic",
       "kind": "mouth_set",
-      "file": "assets/mouth.narrator.png"
+      "file": "assets/mouth.narrator.png",
+      "prompt": "Mouth set for the Loremaster, composited from the approved por.narrator portrait: keep every pixel of the face identical and change only the mouth, lips and jaw inside the anchor box, one frame per mouth shape (rest, closed lips, teeth nearly closed, half open, wide open, rounded, puckered, teeth on lip). Slow, small movements. The frame count and size are not yet settled.",
+      "lore": "Mouth set for the Loremaster: slow, small movements. Kept for talking-avatar stories. Placeholder file for now; the real frames are not yet made."
     },
     "anchor.narrator": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/anchor.narrator.png"
+      "file": "assets/anchor.narrator.png",
+      "prompt": "Anchor frame for the Loremaster: the neutral rest-pose registration frame of por.narrator, face centred, eyes on the upper third, with the mouth box marked in the sidecar so the mouth set aligns.",
+      "lore": "Anchor for the Loremaster: face centred, eyes at the upper third, so the mouth set aligns. Placeholder file for now."
     },
     "amb.wild": {
       "type": "atomic",
@@ -1969,42 +2017,58 @@
     "bd.wild": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.wild.webp"
+      "file": "assets/bd.wild.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. Open wild country at dusk: rolling scrub moor, a faint cart track, a few bent thorn trees, storm sky with one amber seam. No buildings.",
+      "lore": "Open wild ground between roads: tussock, scrub, grey sky, no road in sight. Fallback for any wild space. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.forest": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.forest.webp"
+      "file": "assets/bd.forest.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. A forest track at grey dusk: bare dark trunks, mist low on the ground, a thin amber seam of light through the trunks, leaf litter. No figures.",
+      "lore": "Forest backdrop: close dark trunks, leaf litter, light in pieces. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.mountains": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.mountains.webp"
+      "file": "assets/bd.mountains.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. A narrow pass between grey crags at cold dusk: snow streaks, loose scree, a small wayside cairn, low amber light on the far peaks.",
+      "lore": "Mountain backdrop: bare grey rock, a thin path, cloud on the peaks. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.north": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.north.webp"
+      "file": "assets/bd.north.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. The far north (kingdom N): frost-bitten moor and a still grey lake, pale low sun behind cloud, tufts of dead grass. Used where no terrain binding exists.",
+      "lore": "The northern kingdom, Arisilon: cold grasslands, low sky, frost on the grass, a pale ridge. Fallback for any N arrival. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.village": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.village.webp"
+      "file": "assets/bd.village.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. A thatched village lane at dusk: three or four cottages, a few warm lit windows, a stone well, mud road. No keep in view (the cover painting owns that).",
+      "lore": "Generic village square: thatch, shuttered windows, a well, nobody about. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.citadel": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.citadel.webp"
+      "file": "assets/bd.citadel.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. A stone citadel gatehouse and wall at dusk, limp banners with no device, wet cobbles, torchlight in the arch. No crest.",
+      "lore": "Generic citadel hall: bare stone, a torch, a long table. A place to rally. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.dungeon": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.dungeon.webp"
+      "file": "assets/bd.dungeon.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. A rough-hewn stone vault, wet walls, a low arch ahead leading into black; the only light is a faint warm glow from the viewer's side. No torches on the walls.",
+      "lore": "Dungeon threshold: wet stone steps going down into dark, a low arch. Placeholder file for now; the real backdrop is not yet made."
     },
     "bd.dawn": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.dawn.webp"
+      "file": "assets/bd.dawn.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. Grey-gold dawn over open land after a night: low mist, first amber light along the horizon, quiet and cold, muted hope only.",
+      "lore": "Dawn over open land: grey turning gold at the edge, mist on the ground. Placeholder file for now; the real backdrop is not yet made."
     },
     "cue.flash": {
       "type": "atomic",
