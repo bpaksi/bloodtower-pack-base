@@ -1,0 +1,19 @@
+# Pack check on every pull request (bpaksi/bloodtower#1002).
+# Calls bloodtower's reusable pack-check workflow: Gitleaks with bloodtower's rules, then
+# `pnpm pack:check` (release compile plus the pack lint) on this pack.
+# Both refs are full bloodtower commit SHAs and move together; bump them in one PR.
+name: check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  check:
+    uses: bpaksi/bloodtower/.github/workflows/pack-check.yml@8481a6da7ebd82f3a86bcd12319909532765f573
+    with:
+      bloodtower-ref: 8481a6da7ebd82f3a86bcd12319909532765f573
+      pack-path: "."
