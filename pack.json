@@ -2070,6 +2070,22 @@
       "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. Grey-gold dawn over open land after a night: low mist, first amber light along the horizon, quiet and cold, muted hope only.",
       "lore": "Dawn over open land: grey turning gold at the edge, mist on the ground. Placeholder file for now; the real backdrop is not yet made."
     },
+    "board.lantern": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/board.lantern.webp",
+      "status": "draft",
+      "prompt": "Illusionist, Nano Banana 2.1 (gemini-nano-banana-2.1), 2K 9:16, with item.signet.webp as a style reference only: a single original tall iron-and-bronze standing lantern as a game item sprite, hand-painted dark oil-plate style; ring handle, peaked pyramid roof with finial cap, slim hexagonal dark-bronze cage with chunky cross-bands, heavy flared base on a short foot; one steady candle-like flame, amber #f5c451 to #e8892b, behind warm glass; no glow outside the outline; flat magenta background, keyed out locally; scaled to 480x1032 with real alpha.",
+      "lore": "The standing lantern in the bottom-left corner of the Story board, lit."
+    },
+    "board.lantern~extinguished": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/board.lantern~extinguished.webp",
+      "status": "draft",
+      "prompt": "Illusionist, edit of the board.lantern render with Nano Banana 2.1: the same lantern with the flame out, a blackened wick, cold dark soot-brown glass (#1a1512 to #2b221b) and no warm light on the bronze; only the glass cage differs from board.lantern, and both share one alpha channel.",
+      "lore": "The same lantern gone cold, for a lost game."
+    },
     "cue.flash": {
       "type": "atomic",
       "kind": "tower_cue",

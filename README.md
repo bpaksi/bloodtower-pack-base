@@ -19,7 +19,7 @@ Media files are tracked with Git LFS: `.png`, `.webp`, `.jpg`, `.jpeg`, `.wav`, 
 ## At a glance
 
 - 1 character (`narrator`, "The Loremaster"; voice Charon), 6 heroes (Halden, Tilda, Silas, Fenn, Calder, Rhian), 16 beat bindings.
-- 52 assets, of which 37 are media files (11 images, 9 portraits, 7 voice lines, 4 SFX, 3 ambient beds, 2 music, 1 mouth set) and 1 is a tower cue (`cue.flash`).
+- 54 assets, of which 39 are media files (13 images, 9 portraits, 7 voice lines, 4 SFX, 3 ambient beds, 2 music, 1 mouth set) and 1 is a tower cue (`cue.flash`).
 - Every media asset now carries a `prompt` and a `lore` line.
 
 ## Authoring fields
